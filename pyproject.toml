@@ -1,0 +1,20 @@
+[project]
+name = "gitcontext"
+version = "0.1.0"
+description = "Ask questions about Git repositories with file and commit citations"
+readme = "README.md"
+authors = [
+    { name = "SrimanNarayanaChalicheema", email = "chsrimannarayana2006@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "qdrant-client>=1.14,<2",
+    "tree-sitter-language-pack>=0.13,<1",
+]
+
+[project.scripts]
+gitcontext = "gitcontext:main"
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14.0"]
+build-backend = "uv_build"
